@@ -1,6 +1,6 @@
 {
   "name": "picklr",
-  "version": "0.14.8",
+  "version": "0.14.9",
   "description": "A utility to update a single line in multiple files",
   "main": "index.js",
   "type": "module",
@@ -34,11 +34,11 @@
   "homepage": "https://github.com/localnerve/picklr#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0"
   },
   "overrides": {
-    "minimatch": "^11.0.5"
+    "minimatch": "^11.0.10"
   },
   "funding": [
     {
