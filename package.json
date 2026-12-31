@@ -1,6 +1,6 @@
 {
   "name": "picklr",
-  "version": "0.14.10",
+  "version": "0.14.11",
   "description": "A utility to update a single line in multiple files",
   "main": "index.js",
   "type": "module",
@@ -36,9 +36,6 @@
     "@eslint/js": "^10.0.1",
     "eslint": "^10.17.0",
     "globals": "^17.15.1"
-  },
-  "overrides": {
-    "minimatch": "^11.0.31"
   },
   "funding": [
     {
